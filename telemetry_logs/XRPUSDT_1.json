@@ -1,7 +1,7 @@
 {
   "symbol": "XRPUSDT",
-  "timestamp_utc": "2026-12-04T18:18:16.259872+00:00",
-  "price": 0.78363,
+  "timestamp_utc": "2026-12-05T01:15:24.872555+00:00",
+  "price": 0.72176,
   "hybrid_ai_signal": {
     "action": "buy",
     "confidence": 1.0,
@@ -9,19 +9,19 @@
     "model_path": "models/XRPUSDT_model.pkl"
   },
   "spike_signal": {
-    "forecast": "uncertain",
-    "probability": 0.52,
-    "expected_change_pct": 1.3,
+    "forecast": "likely_no_spike",
+    "probability": 0.35,
+    "expected_change_pct": 0.88,
     "duration_hours": 3,
     "model_path": "models/spike_trend/XRPUSDT_spike_pack.pkl"
   },
   "final_action": "buy",
   "reason": {
-    "summary": "AI expects +186.62%; SpikeProb=0.52 (est 1.3%) over 3h",
+    "summary": "AI expects +211.19%; SpikeProb=0.35 (est 0.88%) over 3h",
     "details": {
-      "ai_rel_diff_pct": 186.619,
-      "spike_prob": 0.52,
-      "spike_est_pct": 1.3
+      "ai_rel_diff_pct": 211.188,
+      "spike_prob": 0.35,
+      "spike_est_pct": 0.88
     }
   },
   "sources": {
