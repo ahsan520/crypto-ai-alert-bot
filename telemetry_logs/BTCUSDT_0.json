@@ -1,11 +1,11 @@
 {
   "symbol": "BTCUSDT",
-  "timestamp_utc": "2026-12-13T00:56:29.570551+00:00",
-  "price": 47743.3,
+  "timestamp_utc": "2026-12-13T14:10:39.820779+00:00",
+  "price": 47927.2,
   "hybrid_ai_signal": {
     "action": "buy",
     "confidence": 1.0,
-    "predicted_price": 105942.914667,
+    "predicted_price": 105883.003333,
     "model_path": "models/BTCUSDT_model.pkl"
   },
   "spike_signal": {
@@ -17,9 +17,9 @@
   },
   "final_action": "buy",
   "reason": {
-    "summary": "AI expects +121.9%; SpikeProb=0.01 (est 0.01%) over 3h",
+    "summary": "AI expects +120.92%; SpikeProb=0.01 (est 0.01%) over 3h",
     "details": {
-      "ai_rel_diff_pct": 121.901,
+      "ai_rel_diff_pct": 120.925,
       "spike_prob": 0.005,
       "spike_est_pct": 0.01
     }
