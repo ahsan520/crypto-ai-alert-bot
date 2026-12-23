@@ -1,7 +1,7 @@
 {
   "symbol": "GALAUSDT",
-  "timestamp_utc": "2026-12-23T17:04:17.892621+00:00",
-  "price": 0.000801945436548,
+  "timestamp_utc": "2026-12-23T22:05:16.885616+00:00",
+  "price": 0.000811444385481,
   "hybrid_ai_signal": {
     "action": "buy",
     "confidence": 1.0,
@@ -17,9 +17,9 @@
   },
   "final_action": "buy",
   "reason": {
-    "summary": "AI expects +1143.03%",
+    "summary": "AI expects +1128.48%",
     "details": {
-      "ai_rel_diff_pct": 1143.028
+      "ai_rel_diff_pct": 1128.477
     }
   },
   "sources": {

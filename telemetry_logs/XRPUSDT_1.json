@@ -1,7 +1,7 @@
 {
   "symbol": "XRPUSDT",
-  "timestamp_utc": "2026-12-23T09:38:13.364476+00:00",
-  "price": 0.77083,
+  "timestamp_utc": "2026-12-23T17:04:17.753611+00:00",
+  "price": 0.76267,
   "hybrid_ai_signal": {
     "action": "buy",
     "confidence": 1.0,
@@ -17,9 +17,9 @@
   },
   "final_action": "buy",
   "reason": {
-    "summary": "AI expects +192.1%",
+    "summary": "AI expects +195.22%",
     "details": {
-      "ai_rel_diff_pct": 192.095
+      "ai_rel_diff_pct": 195.221
     }
   },
   "sources": {
