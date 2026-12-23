@@ -1,7 +1,7 @@
 {
   "symbol": "GALAUSDT",
-  "timestamp_utc": "2026-12-22T09:54:22.712938+00:00",
-  "price": 0.0008406937780091,
+  "timestamp_utc": "2026-12-22T17:26:30.232780+00:00",
+  "price": 0.0007599605245305,
   "hybrid_ai_signal": {
     "action": "buy",
     "confidence": 1.0,
@@ -10,18 +10,18 @@
   },
   "spike_signal": {
     "forecast": "likely_no_spike",
-    "probability": 0.015,
-    "expected_change_pct": 0.04,
+    "probability": 0.305,
+    "expected_change_pct": 0.76,
     "duration_hours": 3,
     "model_path": "models/spike_trend/GALAUSDT_spike_pack.pkl"
   },
   "final_action": "buy",
   "reason": {
-    "summary": "AI expects +1085.74%; SpikeProb=0.01 (est 0.04%) over 3h",
+    "summary": "AI expects +1211.7%; SpikeProb=0.3 (est 0.76%) over 3h",
     "details": {
-      "ai_rel_diff_pct": 1085.736,
-      "spike_prob": 0.015,
-      "spike_est_pct": 0.04
+      "ai_rel_diff_pct": 1211.7,
+      "spike_prob": 0.305,
+      "spike_est_pct": 0.76
     }
   },
   "sources": {
